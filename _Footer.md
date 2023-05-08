@@ -1,4 +1,4 @@
-n줄 요약.
+1. spring 섹션 n줄 요약.
 
 ## spring frame work 의 핵심 기능: 의존성 주입
 - @Component, @Autowired, IOC Container, ApplicationContext, Componenet Scan etc...
