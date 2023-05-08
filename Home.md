@@ -90,3 +90,9 @@ JSP의 경우 InternalResourceView(JstlView) 를 반환하는데, 내부에 forw
 - [김영한 스프링 입문](https://www.inflearn.com/course/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9E%85%EB%AC%B8-%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8#curriculum)
 - [스프링 공식 docs 한글버전](https://godekdls.github.io/Spring%20Boot/documentation-overview/)
 - 이외의 추천할만한 자료 있으면 공유부탁드립니다.
+
+[추가로 알아보면 좋을만한 것]
+- spring boot 와 jpa
+- spring boot 에서 사용하는 도커
+- spring boot 의 프로젝트 빌드
+- 테스트 코드
