@@ -10,6 +10,36 @@ JAVA의 활용도가 높아지면서, JAVA를 이용한 기술이 JSP, Mybatis, 
 Spring은 다른 사람의 코드를 참조하기 쉽고 편리한 구조로
 앞서 말한 기술들을 더 쉽게 사용해주는 오픈소스 프레임워크 이다.
 
+# 스프링 부트 ?
+
+스프링 부트는 스프링으로 애플리케이션을 만들 때에 필요한 설정을 간편하게 처리해주는 별도의 **프레임워크**
+ex )
+![image](https://user-images.githubusercontent.com/79689822/236858269-a6e5d44c-69c1-425b-9997-b6e595413d50.png)
+
+
+## 왜 스프링부트인가?
+
+## 스프링부트가 왜 마이크로서비스에 적합한가?
+
+## 스프링부트의 용어 알아보기
+
+- Spring Initializr
+- Auto Configuration
+- Starter Projects
+
+***
+
+# Spring Framework란?
+
+- 엔터프라이즈급 어플리케이션을 구축할 수 있는 가벼운 솔루션이자, 원스-스탑-숍(One-Stop-Shop)
+- 원하는 부분만 가져다 사용할 수 있도록 **모듈화가 잘 되어 있습니다.**
+- IoC 컨테이너입니다.
+- 선언적으로 트랜잭션을 관리할 수 있습니다.
+- 완전한 기능을 갖춘 MVC Framework를 제공합니다.
+- AOP 지원합니다.
+- 스프링은 도메인 논리 코드와 쉽게 분리될 수 있는 구조로 되어 있습니다
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/79689822/236860692-d360e9df-855a-4084-9b43-0255aacc3978.png">
+
 # **스프링 프레임워크**의 특징
 1. IoC(Inversion of Control, 제어 반전)
 
